@@ -1,0 +1,78 @@
+{
+ "note": "sha256 لكل ملف مرفق. يتحقق منها tests/test_vendor.py. لا تعدّل هذه الملفات يدويًا.",
+ "xlsx": {
+  "file": "xlsx.full.min.js",
+  "version": "0.18.5",
+  "source": "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js",
+  "license": "Apache-2.0",
+  "sri": "sha512-r22gChDnGvBylk90+2e/ycr3RVrDi8DIOkIGNhJlKfuyQM4tIRAI062MaV8sfjQKYVGjOBaZBOA87z+IhZE9DA=="
+ },
+ "font": {
+  "family": "IBM Plex Sans Arabic",
+  "weights": [
+   400,
+   500,
+   700
+  ],
+  "source": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700",
+  "license": "SIL Open Font License 1.1"
+ },
+ "files": {
+  "fonts/plex-arabic-400-arabic.woff2": {
+   "sha256": "6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8",
+   "bytes": 42848
+  },
+  "fonts/plex-arabic-400-cyrillic-ext.woff2": {
+   "sha256": "1144843a05a0eaef92032c0406ee3f001804f2caddba9522e8a265e0a79d46ea",
+   "bytes": 1448
+  },
+  "fonts/plex-arabic-400-latin-ext.woff2": {
+   "sha256": "1935fa1a3326fcd48e20abe864bb30ace43fe58bd572f354c24271ea66208e04",
+   "bytes": 6656
+  },
+  "fonts/plex-arabic-400-latin.woff2": {
+   "sha256": "9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2",
+   "bytes": 19164
+  },
+  "fonts/plex-arabic-500-arabic.woff2": {
+   "sha256": "90aef64fea9794f232332e907d45810ab268d1a11721340025eba2a2cdb36d5c",
+   "bytes": 45296
+  },
+  "fonts/plex-arabic-500-cyrillic-ext.woff2": {
+   "sha256": "93ae908392a01f9af1f73e86e99f1665f899a5b58fe9e56517abd199e47dcd01",
+   "bytes": 1456
+  },
+  "fonts/plex-arabic-500-latin-ext.woff2": {
+   "sha256": "ae5c1a58c18d253e20691f00e401319f01fc568d24d0e50165f276d1a99035b5",
+   "bytes": 6540
+  },
+  "fonts/plex-arabic-500-latin.woff2": {
+   "sha256": "be6a3b2e37f3ad67aa822a55ce356d28c416331c97530a1ec076c2118240ca2d",
+   "bytes": 20088
+  },
+  "fonts/plex-arabic-700-arabic.woff2": {
+   "sha256": "04c730b4292731ccedadd5bd80756124364ae4923895145d9cd7b1f28e443de1",
+   "bytes": 44280
+  },
+  "fonts/plex-arabic-700-cyrillic-ext.woff2": {
+   "sha256": "0c4e072fcf4f07a388448ae321d51fd3915797371a7378270e5630c6d023ea6b",
+   "bytes": 1476
+  },
+  "fonts/plex-arabic-700-latin-ext.woff2": {
+   "sha256": "ab0b9584271f492336d9eadcef96f99b0da07e8e7046220aea5084f1644a9c9d",
+   "bytes": 6564
+  },
+  "fonts/plex-arabic-700-latin.woff2": {
+   "sha256": "ae2d59f91ecf9f7ed279e4a1fc1a9da8170fb0ce5b9152917a8f759033f5777c",
+   "bytes": 19504
+  },
+  "plex-arabic.css": {
+   "sha256": "ec79d738b179b2374c85f27ad191eb5b96992f532c6e70a15a80737556e4222d",
+   "bytes": 5943
+  },
+  "xlsx.full.min.js": {
+   "sha256": "c9506197caf809a075b6dee1da0d36fb19da7158ffe8a88e7b0c96c5d8623c99",
+   "bytes": 881727
+  }
+ }
+}
